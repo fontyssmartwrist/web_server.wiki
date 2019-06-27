@@ -34,3 +34,7 @@ Start with running the MoveIt! package launch file with the following command in
 To start the web server:
     
     roslaunch web_server webserver.launch
+
+To start the commander node:
+   
+    rosrun smart_movement web_moveit_coordinate_node.py
