@@ -1,1 +1,1 @@
-### Tutorial of using website
+### Welcome to the Website user manual!
