@@ -6,7 +6,7 @@ https://github.com/fontyssmartwrist/web_server/wiki/Website-layout-introduction
 
 Communication between ROS and Web server
 
-https://github.com/fontyssmartwrist/web_server/wiki/How-to-make-a-communication-between-ROS-and-Web-server
+https://github.com/fontyssmartwrist/web_server/wiki/Communication-between-ROS-and-Web-server
 
 Load the URDF file in the website
 
