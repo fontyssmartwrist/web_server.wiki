@@ -6,13 +6,13 @@ The WebSocket specification defines an API establishing "socket" connections bet
 
 ### Installing Rosbridge
 
-sudo apt-get install ros-<kinetic>-rosbridge-suite
+`sudo apt-get install ros-<kinetic>-rosbridge-suite`
 
 ### Running Rosbridge
 
 After installing ROS and rosbridge, you need to make sure your system is aware of the packages. To set up your environment for ROS and rosbridge:
 
-source /opt/ros/<rosdistro>/setup.bash
+`source /opt/ros/<rosdistro>/setup.bash`
 
 All that's left is to run rosbridge. To launch rosbridge and its packages like rosbridge_server and rosapi, a launch file is included in the install. To launch the file, run:
 
