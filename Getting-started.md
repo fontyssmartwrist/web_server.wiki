@@ -1,4 +1,4 @@
-If you want test out this web_server package and this commander script, please download the dependencies and for the four installation steps.
+If you want test out this web_server package and this commander script, please download the dependencies and for the five installation steps.
 
 Dependencies
 =====================================================================
