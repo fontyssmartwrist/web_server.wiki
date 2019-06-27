@@ -1,6 +1,7 @@
 ### Welcome to the Website user manual!
 
-https://github.com/fontyssmartwrist/web_server/blob/master/images/2d.png
+![](https://github.com/fontyssmartwrist/web_server/blob/master/images/2d.png)
+
 The Status page shows the status of the robot arm. In the status page user can select three different speed mode to change the movement speed of the robot arm. User can check the connection of ROS and CodeSys is established or not. Then user can check the Emergency button is operational or not. User can check if the movement is ready for receiving new joint goal. User can check each motor is ON or not. User also can click the start button to release the break of the motor and click the stop button to stop the motor. 
 
 The 2D control page shows the 2D control of robot arm. User can move the position of blue point which is moving the top view (x, y view), xz view and yz view of robot arm. User can also check the x, y, z position of robot arm. Then User can click the send button to send the x, y, z value to ROS. 
