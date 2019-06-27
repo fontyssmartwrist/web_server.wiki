@@ -4,7 +4,7 @@ Website layout introduction:
 
 https://github.com/fontyssmartwrist/web_server/wiki/Website-layout-introduction
 
-How to make a communication between ROS and Web server
+Communication between ROS and Web server
 
 https://github.com/fontyssmartwrist/web_server/wiki/How-to-make-a-communication-between-ROS-and-Web-server
 
