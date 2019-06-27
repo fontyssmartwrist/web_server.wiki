@@ -22,7 +22,7 @@ This will run rosbridge and create a WebSocket on port 9090 by default.
 
 You can configure the port by setting the ~/port param in ROS. An example launch file that will run rosbridge on port 8080 would look like: 
 
-`  <!-- Websocket bridge -->`
+  `<!-- Websocket bridge -->`
   `<include file="$(find rosbridge_server)/launch/rosbridge_websocket.launch">`
     `<arg name="port" value="$(arg websocket_port)" />`
   `</include>`
