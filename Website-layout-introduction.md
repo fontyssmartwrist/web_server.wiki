@@ -1,4 +1,4 @@
-### Welcome to the web_server wiki!
+### Welcome to the Website layout introduction!
 
 This is the idea of Web page design with Landscape view and portrait view.
 
