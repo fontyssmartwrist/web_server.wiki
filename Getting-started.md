@@ -1,1 +1,1 @@
-Getting started
+If you want test out this web_server package and this commander script, please download the dependencies and for the four installation steps.
