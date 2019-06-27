@@ -56,12 +56,9 @@ It is important to remember to call the init() function when this page is loaded
 
 Within the HTML <body> we create a div with a matching ID for the viewer. This is where the interactive markers will be shown. 
 
-<div class="middle">
-          <div id="viewContainer">
-              <div id="urdf">
-              </div>
-          </div>  
-  </div>
-
-roslaunch 
-roslaunch web_server webserver.launch
+`<div class="middle">`
+          `<div id="viewContainer">`
+              `<div id="urdf">`
+              `</div>`
+          `</div>  `
+  `</div>`
