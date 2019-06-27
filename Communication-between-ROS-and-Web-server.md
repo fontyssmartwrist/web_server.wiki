@@ -8,3 +8,7 @@ sudo apt-get install ros-<kinetic>-rosbridge-suite
 
 ### Running Rosbridge
 
+After installing ROS and rosbridge, you need to make sure your system is aware of the packages. To set up your environment for ROS and rosbridge: 
+
+roslaunch rosbridge_server rosbridge_websocket.launch
+
