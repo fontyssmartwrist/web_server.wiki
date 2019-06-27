@@ -10,9 +10,17 @@ sudo apt-get install ros-<kinetic>-rosbridge-suite
 
 ### Running Rosbridge
 
-After installing ROS and rosbridge, you need to make sure your system is aware of the packages. To set up your environment for ROS and rosbridge: 
+After installing ROS and rosbridge, you need to make sure your system is aware of the packages. To set up your environment for ROS and rosbridge:
+
+source /opt/ros/<rosdistro>/setup.bash
+
+All that's left is to run rosbridge. To launch rosbridge and its packages like rosbridge_server and rosapi, a launch file is included in the install. To launch the file, run:
 
 roslaunch rosbridge_server rosbridge_websocket.launch
+
+This will run rosbridge and create a WebSocket on port 9090 by default.
+
+You can configure the port by setting the ~/port param in ROS. An example launch file that will run rosbridge on port 8080 would look like: 
 
 `<launch>`
   `<include file="$(find rosbridge_server)/launch/rosbridge_websocket.launch" > `
