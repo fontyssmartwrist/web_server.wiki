@@ -6,5 +6,7 @@ https://github.com/fontyssmartwrist/web_server/wiki/Website-layout-introduction
 
 Website user manual:
 
+https://github.com/fontyssmartwrist/web_server/wiki/Website-user-manual
+
 
 
