@@ -16,5 +16,9 @@ Website user manual:
 
 https://github.com/fontyssmartwrist/web_server/wiki/Website-user-manual
 
+Getting started:
+
+https://github.com/fontyssmartwrist/web_server/wiki/Getting-started
+
 
 
