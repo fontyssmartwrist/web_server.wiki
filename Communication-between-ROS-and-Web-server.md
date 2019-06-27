@@ -4,3 +4,6 @@ Rosbridge provides a JSON API to ROS functionality for non-ROS programs. There a
 
 Installing Rosbridge
 sudo apt-get install ros-<kinetic>-rosbridge-suite
+
+Running Rosbridge
+
