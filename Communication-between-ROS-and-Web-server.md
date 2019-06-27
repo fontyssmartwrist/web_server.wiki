@@ -16,7 +16,7 @@ After installing ROS and rosbridge, you need to make sure your system is aware o
 
 All that's left is to run rosbridge. To launch rosbridge and its packages like rosbridge_server and rosapi, a launch file is included in the install. To launch the file, run:
 
-roslaunch rosbridge_server rosbridge_websocket.launch
+`roslaunch rosbridge_server rosbridge_websocket.launch`
 
 This will run rosbridge and create a WebSocket on port 9090 by default.
 
