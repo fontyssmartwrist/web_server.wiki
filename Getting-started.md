@@ -19,6 +19,10 @@ Install guide
 	sudo apt-get install ros-kinetic-trac-ik-kinematics-plugin
    
    3) Install rosbridge server with the following command
+
+sudo apt 
+
+dxdg
    
     sudo apt-get install ros-kinetic-rosbridge-server
    
