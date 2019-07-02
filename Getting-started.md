@@ -24,7 +24,8 @@ Install guide
    
    4) Clone this project and the dependencies to your catkin's workspace src folder
    5) Run catkin_make to build 
-sudo apt install ros-kinetic-moveit
+    
+    sudo apt install ros-kinetic-moveit
 
 
 Running
